@@ -1,0 +1,6 @@
+{
+  "name": "bizuxvolt",
+  "description": "AI buddy-cop chat app where wise, gentle Bizu and flashy, overconfident Volt provide contrasting, comedic, and heartfelt advice.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
